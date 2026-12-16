@@ -1,0 +1,17 @@
+# Ignore compiled executables
+/exercise*
+!/exercise*.cpp
+
+/excercise*
+!/excercise*.cpp
+
+/excersize*
+!/excersize*.cpp
+
+# Ignore compiled executables
+*.exe
+
+# Ignore VS Code settings
+.vscode/
+
+

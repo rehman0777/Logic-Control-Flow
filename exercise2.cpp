@@ -27,7 +27,6 @@ int main(){
         cout << "you are not eligible for vote \n";
     }
     
-
    
     return 0;
 }
