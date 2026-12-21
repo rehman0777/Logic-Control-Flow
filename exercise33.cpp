@@ -28,7 +28,7 @@ int main(){
 //  0 0 0 0 1 0 0 0 0 0 0 = 1 << k = 1 << 6
 //  0 0 0 0 1 0 1 0 1 1 1 = N ^ (1 << k)
 //  0 0 0 0 1 0 1 0 1 1 1 = N | (1 << k) // lykin ye or | kay stah b to flip ho skta h ?
-// nut or | ma agr 1 1 ho gya to wo 1 ho jaye ga jo k flip nhi ho skta is liye xor use keya us ma 1 ^ 1 = 0 ye 0 ^ 0 = 0 hota h.
+// but or | ma agr 1 1 ho gya to wo 1 ho jaye ga jo k flip nhi ho skta is liye xor use keya us ma 1 ^ 1 = 0 ye 0 ^ 0 = 0 hota h.
 
     return 0;
 }

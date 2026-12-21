@@ -11,7 +11,7 @@ int main(){
     cout << "Enter an HTTP status code: ";
     cin >> inputStatusCode;
 
-    switch (int statusCode = inputStatusCode; statusCode)
+    switch (inputStatusCode)
     {
         case 200:
             cout << "OK: Request completed successfully" << endl;

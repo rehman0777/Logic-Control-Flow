@@ -1,4 +1,5 @@
-// Calculate a parking fee with tiered pricing and a daily maximum.
+// Calculate parking fee: $2 for first 2 hours, $1.50/hr up to 5 hours, flat $10
+// max per day.
 
 #include <iostream>
 #include <iomanip>

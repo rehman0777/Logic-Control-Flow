@@ -15,7 +15,7 @@ int main(){
 
     while (!(cin >> left >> right) || left > right)
     {
-        cout << "Invalid range!! Enter L less than or equal to R: ";
+        cout << "Invalid range!! Enter L less than or equal t12o R: ";
         cin.clear();
         cin.ignore(1000, '\n');
     }
