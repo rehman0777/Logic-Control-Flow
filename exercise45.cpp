@@ -11,10 +11,9 @@ using namespace std;
 int main (){
 
     char sLatter = 'n';
-    char ascii32 = '_';
-
-    char cLatter = sLatter & ascii32;
-
+    char ascii97 = '_';
+   
+    char cLatter = sLatter & ascii97;
 
     cout << sLatter << endl;
 
