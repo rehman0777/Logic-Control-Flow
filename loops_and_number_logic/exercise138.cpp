@@ -6,15 +6,16 @@
 
 using namespace std;
 
-
 int findFirstLastSum(int n){
 
     int lastDigit = n % 10;
 
     long long firstDigit = n;
+
     while (firstDigit >= 10) {
         firstDigit = firstDigit / 10;
     }
+
     int sum = firstDigit + lastDigit;
 
     return sum;
