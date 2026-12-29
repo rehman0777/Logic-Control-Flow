@@ -1,4 +1,5 @@
-// Print a full diamond of stars with height 2N - 1.
+// Print a full diamond pattern of stars (pyramid on
+// top, inverted pyramid below).
 
 #include <iostream>
 
@@ -17,31 +18,26 @@ int main(){
         cin.ignore(1000, '\n');
     }
 
-    for (int row = 1; row <= size; row++)
-    {
-        for (int space = 1; space <= size - row; space++)
-        {
+   for(int row = 1; row <= size; row++){
+        for(int sp = 1; sp <= size - row; sp++){
             cout << " ";
         }
-        for (int star = 1; star <= 2 * row - 1; star++)
-        {
+        for(int st = 1; st <= 2 * row - 1; st++){
             cout << "*";
         }
-        cout << endl;
-    }
+        cout << endl; 
+   }
 
-    for (int row = size - 1; row >= 1; row--)
-    {
-        for (int space = 1; space <= size - row; space++)
-        {
+
+   for(int rr = size; rr >= 1; rr--){
+     for(int sp = 1; sp <= size - rr; sp++){
             cout << " ";
-        }
-        for (int star = 1; star <= 2 * row - 1; star++)
-        {
+     }
+      for(int st = 1; st <= 2 * rr - 1; st++){
             cout << "*";
-        }
-        cout << endl;
-    }
+     }
+    cout << endl; 
+   }
 
     return 0;
 }

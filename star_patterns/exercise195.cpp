@@ -1,4 +1,5 @@
-// Print a right-aligned right-angled triangle of stars.
+// Print a right-side star triangle by adding spaces
+// before the stars.
 
 #include <iostream>
 
@@ -17,14 +18,11 @@ int main(){
         cin.ignore(1000, '\n');
     }
 
-    for (int row = 1; row <= height; row++)
-    {
-        for (int space = 1; space <= height - row; space++)
-        {
+    for(int row = 1; row <= height; row ++){
+        for(int s = 1; s <= height - row; s++){
             cout << " ";
         }
-        for (int star = 1; star <= row; star++)
-        {
+        for(int star = 1; star <= row; star++){
             cout << "*";
         }
         cout << endl;

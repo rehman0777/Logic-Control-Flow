@@ -1,4 +1,5 @@
-// Print a solid rectangle of stars.
+// Print a solid square of stars with N rows and N
+// columns.
 
 #include <iostream>
 

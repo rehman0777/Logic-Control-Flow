@@ -1,4 +1,4 @@
-// Print a hollow rectangle border of stars.
+// Print a hollow square of stars (stars only on the border, spaces inside).
 
 #include <iostream>
 

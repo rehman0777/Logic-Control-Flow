@@ -1,4 +1,4 @@
-// Print a centered pyramid of stars.
+// Print a centered star pyramid of N rows.
 
 #include <iostream>
 
@@ -17,16 +17,15 @@ int main(){
         cin.ignore(1000, '\n');
     }
 
-    for (int row = 1; row <= height; row++)
-    {
-        for (int space = 1; space <= height - row; space++)
-        {
+    for(int row = 1; row <= height; row++){
+
+        for(int sp = 1; sp <= height - row; sp++){
             cout << " ";
         }
-        for (int star = 1; star <= 2 * row - 1; star++)
-        {
-            cout << "*";
+        for(int st = 1; st <= 2 * row - 1; st++){
+            cout <<  "*";
         }
+
         cout << endl;
     }
 

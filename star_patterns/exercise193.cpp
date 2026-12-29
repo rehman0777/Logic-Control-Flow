@@ -17,14 +17,12 @@ int main(){
         cin.ignore(1000, '\n');
     }
 
-    for (int row = 1; row <= height; row++)
-    {
-        for (int column = 1; column <= row; column++)
-        {
+    for(int row = 1; row <= height; row++){
+
+        for(int col = 1; col <= row; col++){
             cout << "*";
         }
         cout << endl;
     }
-
     return 0;
 }

@@ -17,6 +17,8 @@ int main(){
         cin.ignore(1000, '\n');
     }
 
+
+
     for (int row = 1; row <= size; row++)
     {
         for (int space = 1; space <= size - row; space++)
